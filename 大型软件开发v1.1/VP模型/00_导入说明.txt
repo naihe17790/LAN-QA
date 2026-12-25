@@ -1,0 +1,59 @@
+局域网知识问答社区 · 用 Visual Paradigm 建模的操作说明
+
+一、这批文件是什么
+
+1. 用况模型图集.pdf —— 8 张图，已按 Visual Paradigm 的默认画法重画：黑线白底、UML 标准形状、
+   无彩色填充；图页为 A3 横版，图上文字在打印时保持可读。
+2. VP模型\01_用况模型_概况图.xmi —— 6 个参与者、10 个用况、27 条通信关联（箭头指向用况，
+   表示参与者发起），用况放在名为“局域网知识问答社区”的包里，对应图 3。
+3. VP模型\02_用况包与依赖.xmi —— 5 个用况包及其中的用况，4 条依赖均指向“身份与内容包”，
+   对应图 5。
+4. VP模型\03_健壮性分析.xmi —— 7 个分析类（1 个边界、1 个控制、5 个实体）与 6 条带消息名的
+   关联，对应图 8。
+
+XMI 是 OMG 的 UML 标准交换格式（UML 2.5.1 / XMI 2.5.1），Visual Paradigm 可以直接导入。
+本机未安装 Visual Paradigm，无法离线生成 .vpp（VP 的私有工程格式），因此给你“XMI + 导入步骤”：
+导入后另存一次就是 .vpp，模型与图集完全一致。
+
+二、导入步骤（VP 16 / 17 / 18 通用）
+
+1. 打开 Visual Paradigm，Project > New 新建一个空项目（也可打开已有项目）。
+2. 菜单 File > Import > XMI...（部分版本在 Project > Import > XMI）。
+3. 选择 01_用况模型_概况图.xmi；弹出对话框里 UML 版本选 UML 2.5（若提示不兼容，改选 UML 2.1
+   再导入一次）；若有 Import Diagram / Import Notation 选项，一并勾选。
+4. 导入完成后，Model Explorer 里会出现“局域网知识问答社区 用况模型”包和 6 个参与者。
+5. 新建用况图：右键该包 > New Diagram > Use Case Diagram，命名“用况图（概况图）”；
+   把参与者与用况从 Model Explorer 拖到画布上，连线会自动建立（关联已在模型里）。
+   排布乱时用 Diagram > Layout > Auto Layout，或右键 > Layout > Orthogonal。
+6. 同样方式导入 02、03 两个 XMI；包图用 Package Diagram，健壮性分析用 Class Diagram。
+7. 保存工程：File > Save As，存为“局域网知识问答社区_用况模型.vpp”。
+8. 导出图片：File > Export > Active Diagram as Image（PNG，建议 300dpi）；
+   或 Export > PDF 导出整份图集。
+
+三、健壮性分析的补充动作（重要）
+
+XMI 只能带模型，带不了 VP 的“健壮性分析”图标。导入 03 之后，需要补一步：
+
+方式一（快）：选中 7 个类，右键 > Stereotypes > 勾选 boundary / control / entity，
+再右键 > Presentation Options 打开 Show Stereotype，类框上就会显示 «boundary» 等字样。
+
+方式二（更像课件插图）：用 VP 的 Robustness Analysis 工具条重画——拖 1 个 Actor、
+1 个 Boundary、1 个 Control、5 个 Entity，再用 Association 按消息名连起来（消息名见 XMI 里
+关联的 name：提交、创建、关联标签、挂接附件、校验权限与状态、记录发帖行为）。
+三种图标正好对应 OOSAD 07 的三条规则，评审时更直观。
+
+四、两张不走 UML 的图
+
+图 1（问题空间与系统上下文）与图 2（涉众—价值—目标—用况）不是 UML 图，
+VP 里用 Custom Diagram 新建（New Diagram > Custom > Custom Diagram），用矩形、文本与连线拼即可；
+也可以直接引用图集里的图片，评审时说明“业务语境图，用于界定边界与价值，不参与 UML 模型”。
+
+五、提交建议
+
+.vpp 工程 + 导出的 PNG/PDF + 图集 PDF 一起交。老师若要检查“是不是用 VP 画的”，
+打开 .vpp 能看到模型树（参与者、用况、包、类）与每张图的图框，证据最直接。
+
+六、与文本的对应
+
+图 3 与《用况模型》4.1 节对应；图 4 对应 4.1 节的透视图说明；图 5 对应 4.4 节；
+图 6 对应 5.1 节与 6.1 节；图 7 对应 1.3 节与 7.2 节；图 8 对应 8.1 节的用况实现。

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.5.1" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001">
+  <uml:Model xmi:id="_model_uc" name="局域网知识问答社区 用况模型">
+    <packagedElement xmi:type="uml:Package" xmi:id="_pkg_system" name="局域网知识问答社区">
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-01" name="UC-01 发布问题"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-02" name="UC-02 回答问题"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-03" name="UC-03 为内容投票"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-04" name="UC-04 采纳最佳答案"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-05" name="UC-05 检索与浏览知识"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-06" name="UC-06 管理个人知识空间"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-07" name="UC-07 举报违规内容"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-08" name="UC-08 审核与处置违规内容"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-09" name="UC-09 加入社区"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="UC-10" name="UC-10 归档、备份与运行统计"/>
+    </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="ACT-01" name="ACT-01 访客"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="ACT-02" name="ACT-02 社区成员"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="ACT-03" name="ACT-03 内容维护者"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="ACT-04" name="ACT-04 社区管理员"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="ACT-05" name="ACT-05 运维管理员"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="ACT-06" name="ACT-06 定时任务调度器"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as1" name="">
+    <memberEnd xmi:idref="_as1_src"/>
+    <memberEnd xmi:idref="_as1_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as1_src" type="ACT-01" association="_as1"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as1_dst" type="UC-05" association="_as1" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as2" name="">
+    <memberEnd xmi:idref="_as2_src"/>
+    <memberEnd xmi:idref="_as2_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as2_src" type="ACT-01" association="_as2"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as2_dst" type="UC-09" association="_as2" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as3" name="">
+    <memberEnd xmi:idref="_as3_src"/>
+    <memberEnd xmi:idref="_as3_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as3_src" type="ACT-02" association="_as3"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as3_dst" type="UC-01" association="_as3" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as4" name="">
+    <memberEnd xmi:idref="_as4_src"/>
+    <memberEnd xmi:idref="_as4_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as4_src" type="ACT-02" association="_as4"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as4_dst" type="UC-02" association="_as4" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as5" name="">
+    <memberEnd xmi:idref="_as5_src"/>
+    <memberEnd xmi:idref="_as5_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as5_src" type="ACT-02" association="_as5"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as5_dst" type="UC-03" association="_as5" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as6" name="">
+    <memberEnd xmi:idref="_as6_src"/>
+    <memberEnd xmi:idref="_as6_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as6_src" type="ACT-02" association="_as6"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as6_dst" type="UC-04" association="_as6" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as7" name="">
+    <memberEnd xmi:idref="_as7_src"/>
+    <memberEnd xmi:idref="_as7_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as7_src" type="ACT-02" association="_as7"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as7_dst" type="UC-05" association="_as7" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as8" name="">
+    <memberEnd xmi:idref="_as8_src"/>
+    <memberEnd xmi:idref="_as8_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as8_src" type="ACT-02" association="_as8"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as8_dst" type="UC-06" association="_as8" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as9" name="">
+    <memberEnd xmi:idref="_as9_src"/>
+    <memberEnd xmi:idref="_as9_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as9_src" type="ACT-02" association="_as9"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as9_dst" type="UC-07" association="_as9" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as10" name="">
+    <memberEnd xmi:idref="_as10_src"/>
+    <memberEnd xmi:idref="_as10_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as10_src" type="ACT-03" association="_as10"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as10_dst" type="UC-08" association="_as10" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as11" name="">
+    <memberEnd xmi:idref="_as11_src"/>
+    <memberEnd xmi:idref="_as11_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as11_src" type="ACT-04" association="_as11"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as11_dst" type="UC-08" association="_as11" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as12" name="">
+    <memberEnd xmi:idref="_as12_src"/>
+    <memberEnd xmi:idref="_as12_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as12_src" type="ACT-05" association="_as12"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as12_dst" type="UC-10" association="_as12" isNavigable="true"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_as13" name="">
+    <memberEnd xmi:idref="_as13_src"/>
+    <memberEnd xmi:idref="_as13_dst"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as13_src" type="ACT-06" association="_as13"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_as13_dst" type="UC-10" association="_as13" isNavigable="true"/>
+  </packagedElement>
+  </uml:Model>
+</xmi:XMI>
