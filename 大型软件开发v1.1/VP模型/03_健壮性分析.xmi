@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.5.1" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20131001">
+  <uml:Model xmi:id="_model_rob" name="UC-01 用况实现（健壮性分析）">
+    <packagedElement xmi:type="uml:Package" xmi:id="_pkg_rob" name="UC-01 发布问题">
+      <packagedElement xmi:type="uml:Actor" xmi:id="ACT-02" name="ACT-02 社区成员"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cls0" name="发布问题界面"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cls1" name="发布问题控制器"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cls2" name="问题"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cls3" name="标签"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cls4" name="附件"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cls5" name="用户"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_cls6" name="信誉记录"/>
+      <packagedElement xmi:type="uml:Association" xmi:id="_ra0" name="提交">
+        <memberEnd xmi:idref="_ra0_s"/>
+        <memberEnd xmi:idref="_ra0_d"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra0_s" type="_cls0" association="_ra0"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra0_d" type="_cls1" association="_ra0" isNavigable="true"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_ra1" name="创建">
+        <memberEnd xmi:idref="_ra1_s"/>
+        <memberEnd xmi:idref="_ra1_d"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra1_s" type="_cls1" association="_ra1"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra1_d" type="_cls2" association="_ra1" isNavigable="true"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_ra2" name="关联标签">
+        <memberEnd xmi:idref="_ra2_s"/>
+        <memberEnd xmi:idref="_ra2_d"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra2_s" type="_cls1" association="_ra2"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra2_d" type="_cls3" association="_ra2" isNavigable="true"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_ra3" name="挂接附件">
+        <memberEnd xmi:idref="_ra3_s"/>
+        <memberEnd xmi:idref="_ra3_d"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra3_s" type="_cls1" association="_ra3"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra3_d" type="_cls4" association="_ra3" isNavigable="true"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_ra4" name="校验权限与状态">
+        <memberEnd xmi:idref="_ra4_s"/>
+        <memberEnd xmi:idref="_ra4_d"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra4_s" type="_cls1" association="_ra4"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra4_d" type="_cls5" association="_ra4" isNavigable="true"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="_ra5" name="记录发帖行为">
+        <memberEnd xmi:idref="_ra5_s"/>
+        <memberEnd xmi:idref="_ra5_d"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra5_s" type="_cls1" association="_ra5"/>
+        <ownedEnd xmi:type="uml:Property" xmi:id="_ra5_d" type="_cls6" association="_ra5" isNavigable="true"/>
+      </packagedElement>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>
